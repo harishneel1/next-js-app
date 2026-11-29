@@ -1,5 +1,5 @@
 
-name: Integration
+name: Integration Workflow 
 
 on:
   push:
